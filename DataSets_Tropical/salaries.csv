@@ -1,0 +1,219 @@
+company,job,degree,salary_above_300k
+Orange Cameroun,marketing officer,HND,0
+SCB,sales executive,masters,1
+Express Union,field officer,bachelors,0
+SOSUCAM,logistics coordinator,masters,0
+SOSUCAM,project manager,masters,1
+Ecobank,software engineer,HND,1
+Express Union,software engineer,HND,1
+Express Union,software engineer,masters,1
+Total Energies,business manager,bachelors,1
+Orange Cameroun,accountant,HND,0
+Total Energies,IT technician,PhD,1
+Ringo,logistics coordinator,HND,0
+Ecobank,project manager,professional certificate,0
+MTN Cameroun,software engineer,PhD,0
+Ringo,business manager,masters,1
+Express Union,field officer,masters,0
+UBA Cameroun,network engineer,masters,0
+Ecobank,project manager,masters,1
+Ringo,business manager,professional certificate,0
+UBA Cameroun,network engineer,HND,0
+Total Energies,data analyst,masters,1
+CamPost,business manager,PhD,1
+SCB,IT technician,HND,0
+MTN Cameroun,network engineer,masters,1
+Orange Cameroun,project manager,HND,1
+Afriland First Bank,logistics coordinator,bachelors,0
+Afriland First Bank,field officer,HND,0
+CamPost,sales executive,PhD,1
+SOSUCAM,IT technician,bachelors,0
+SCB,sales executive,PhD,1
+Orange Cameroun,project manager,bachelors,1
+Orange Cameroun,IT technician,professional certificate,0
+Ringo,software engineer,PhD,0
+CAMTEL,network engineer,bachelors,1
+UBA Cameroun,data analyst,bachelors,1
+MTN Cameroun,HR manager,PhD,0
+MTN Cameroun,network engineer,PhD,1
+SCB,project manager,masters,1
+Total Energies,HR manager,professional certificate,0
+SOSUCAM,accountant,PhD,1
+Ecobank,sales executive,masters,1
+Total Energies,IT technician,masters,1
+SABC,HR manager,professional certificate,1
+SOSUCAM,marketing officer,bachelors,0
+UBA Cameroun,data analyst,PhD,1
+Total Energies,business manager,PhD,1
+CamPost,project manager,HND,1
+Orange Cameroun,HR manager,masters,1
+Orange Cameroun,accountant,professional certificate,1
+Ringo,logistics coordinator,professional certificate,0
+MTN Cameroun,HR manager,HND,1
+SABC,marketing officer,PhD,1
+CamPost,logistics coordinator,bachelors,0
+CamPost,field officer,masters,1
+SCB,network engineer,PhD,1
+Express Union,marketing officer,HND,0
+Express Union,logistics coordinator,professional certificate,1
+SCB,IT technician,PhD,0
+CamPost,marketing officer,bachelors,0
+Afriland First Bank,field officer,PhD,0
+Ringo,accountant,HND,0
+CAMTEL,data analyst,HND,0
+Express Union,marketing officer,PhD,1
+CamPost,field officer,professional certificate,1
+CamPost,marketing officer,masters,1
+MTN Cameroun,software engineer,bachelors,1
+Afriland First Bank,software engineer,HND,1
+SCB,project manager,PhD,1
+AES-SONEL,sales executive,PhD,1
+Afriland First Bank,software engineer,masters,1
+SABC,logistics coordinator,professional certificate,0
+AES-SONEL,data analyst,bachelors,1
+CamPost,project manager,masters,1
+Express Union,logistics coordinator,masters,0
+SABC,field officer,PhD,1
+Express Union,marketing officer,masters,1
+UBA Cameroun,network engineer,professional certificate,1
+Ringo,sales executive,bachelors,0
+SOSUCAM,logistics coordinator,HND,0
+CAMTEL,data analyst,bachelors,1
+Total Energies,project manager,professional certificate,0
+SABC,IT technician,bachelors,0
+CamPost,logistics coordinator,professional certificate,1
+Ringo,accountant,masters,1
+Afriland First Bank,field officer,bachelors,0
+Express Union,business manager,masters,1
+SABC,IT technician,HND,0
+SCB,network engineer,professional certificate,0
+Express Union,business manager,PhD,1
+Afriland First Bank,business manager,bachelors,1
+SABC,marketing officer,masters,1
+CAMTEL,HR manager,bachelors,0
+Ecobank,field officer,PhD,0
+Express Union,IT technician,professional certificate,1
+SOSUCAM,marketing officer,professional certificate,1
+CAMTEL,sales executive,HND,0
+SOSUCAM,marketing officer,PhD,0
+MTN Cameroun,IT technician,PhD,1
+Express Union,data analyst,PhD,1
+Orange Cameroun,IT technician,masters,1
+Orange Cameroun,HR manager,bachelors,0
+Afriland First Bank,HR manager,HND,1
+Total Energies,sales executive,bachelors,0
+Ecobank,software engineer,masters,1
+SABC,project manager,PhD,1
+CAMTEL,project manager,professional certificate,1
+SCB,project manager,bachelors,1
+Express Union,field officer,PhD,0
+Express Union,field officer,professional certificate,0
+SABC,IT technician,professional certificate,0
+Ecobank,data analyst,bachelors,1
+AES-SONEL,business manager,bachelors,1
+Afriland First Bank,logistics coordinator,professional certificate,0
+AES-SONEL,data analyst,PhD,1
+CamPost,business manager,HND,0
+Total Energies,accountant,masters,1
+Ringo,sales executive,professional certificate,0
+Express Union,marketing officer,professional certificate,1
+Ringo,software engineer,HND,1
+Ringo,accountant,professional certificate,1
+Orange Cameroun,HR manager,PhD,1
+Afriland First Bank,business manager,masters,1
+SCB,network engineer,bachelors,1
+AES-SONEL,sales executive,professional certificate,0
+SOSUCAM,IT technician,masters,1
+UBA Cameroun,field officer,HND,0
+AES-SONEL,network engineer,HND,0
+Ringo,sales executive,PhD,1
+SABC,HR manager,PhD,0
+CamPost,marketing officer,professional certificate,0
+Ecobank,field officer,masters,1
+CAMTEL,HR manager,HND,1
+MTN Cameroun,IT technician,masters,1
+Ringo,business manager,HND,0
+CamPost,logistics coordinator,PhD,0
+CamPost,sales executive,bachelors,0
+Express Union,data analyst,HND,0
+CAMTEL,project manager,bachelors,1
+Ecobank,sales executive,HND,0
+Orange Cameroun,marketing officer,bachelors,0
+SCB,network engineer,HND,0
+Ecobank,field officer,professional certificate,1
+SABC,field officer,professional certificate,0
+Total Energies,sales executive,PhD,1
+Express Union,logistics coordinator,PhD,1
+CAMTEL,network engineer,HND,0
+Afriland First Bank,logistics coordinator,PhD,0
+CAMTEL,HR manager,PhD,0
+Ringo,IT technician,HND,0
+Ringo,business manager,PhD,1
+UBA Cameroun,software engineer,PhD,0
+Ringo,software engineer,bachelors,1
+Total Energies,HR manager,HND,1
+Afriland First Bank,HR manager,professional certificate,1
+Afriland First Bank,software engineer,professional certificate,1
+SOSUCAM,accountant,bachelors,0
+SABC,IT technician,masters,1
+Express Union,business manager,bachelors,1
+Orange Cameroun,accountant,bachelors,0
+Ecobank,project manager,bachelors,1
+SABC,logistics coordinator,PhD,0
+Total Energies,project manager,PhD,0
+MTN Cameroun,software engineer,professional certificate,1
+SOSUCAM,software engineer,HND,1
+AES-SONEL,sales executive,masters,1
+MTN Cameroun,network engineer,bachelors,1
+Total Energies,data analyst,professional certificate,1
+UBA Cameroun,software engineer,HND,1
+Orange Cameroun,project manager,PhD,0
+Total Energies,HR manager,bachelors,0
+Ecobank,sales executive,PhD,1
+Express Union,data analyst,masters,1
+CamPost,marketing officer,HND,1
+Total Energies,HR manager,PhD,1
+Afriland First Bank,business manager,PhD,1
+Total Energies,accountant,professional certificate,1
+Afriland First Bank,field officer,masters,1
+SABC,project manager,bachelors,1
+Express Union,IT technician,PhD,1
+CAMTEL,project manager,PhD,1
+CamPost,logistics coordinator,masters,1
+Ringo,IT technician,masters,1
+Total Energies,sales executive,HND,0
+MTN Cameroun,network engineer,professional certificate,1
+UBA Cameroun,data analyst,masters,1
+Ringo,accountant,bachelors,0
+MTN Cameroun,IT technician,HND,0
+AES-SONEL,data analyst,professional certificate,0
+SOSUCAM,marketing officer,masters,1
+UBA Cameroun,software engineer,professional certificate,0
+MTN Cameroun,software engineer,masters,1
+Express Union,business manager,HND,0
+Express Union,software engineer,professional certificate,1
+AES-SONEL,business manager,PhD,1
+Total Energies,project manager,HND,1
+SABC,logistics coordinator,masters,0
+Total Energies,project manager,masters,1
+SABC,marketing officer,professional certificate,0
+CAMTEL,data analyst,masters,1
+Ecobank,data analyst,PhD,1
+SCB,project manager,professional certificate,1
+SABC,marketing officer,HND,1
+Afriland First Bank,HR manager,PhD,1
+AES-SONEL,business manager,HND,0
+SCB,sales executive,HND,0
+CAMTEL,sales executive,professional certificate,0
+UBA Cameroun,data analyst,professional certificate,0
+SOSUCAM,project manager,bachelors,1
+Total Energies,accountant,HND,0
+AES-SONEL,business manager,masters,1
+Total Energies,business manager,professional certificate,0
+SABC,field officer,bachelors,0
+SOSUCAM,software engineer,masters,1
+Orange Cameroun,IT technician,HND,0
+Ecobank,software engineer,PhD,1
+Ringo,software engineer,professional certificate,0
+UBA Cameroun,field officer,PhD,0
+AES-SONEL,network engineer,masters,0

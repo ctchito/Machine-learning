@@ -1,0 +1,81 @@
+city,quarter,area_m2,bedrooms,age_years,price_fcfa
+Yaoundé,Bastos,200,3,7,63286000
+Yaoundé,Melen,362,4,1,110204000
+Bafoussam,Kamkop,318,4,0,58993000
+Bamenda,Nkwen,172,4,18,20874000
+Douala,Akwa,276,3,8,98693000
+Kribi,Centre Ville,107,4,3,15674000
+Kribi,Londji,195,6,1,34610000
+Bamenda,Commercial Ave,253,2,17,31133000
+Maroua,Palar,355,3,22,22316000
+Bafoussam,Djeleng,100,6,7,20553000
+Ngaoundéré,Ngaoundal,292,5,26,28425000
+Kribi,Grand Batanga,167,5,8,28240000
+Yaoundé,Omnisports,333,5,7,106905000
+Ngaoundéré,Ngaoundal,387,5,17,36535000
+Kribi,Centre Ville,177,6,1,32476000
+Ngaoundéré,Ngaoundal,93,3,29,11655000
+Kribi,Centre Ville,395,4,12,70835000
+Garoua,Plateau,195,3,7,23235000
+Bamenda,Mile 2,359,4,28,48245000
+Kribi,Centre Ville,130,4,15,15305000
+Douala,Bonapriso,138,5,5,69390000
+Ngaoundéré,Baladji,92,4,12,10875000
+Garoua,Figuil,188,4,27,21845000
+Yaoundé,Obili,388,3,3,137088000
+Buea,Mile 17,61,5,28,12809000
+Bamenda,Up-Station,319,2,27,43983000
+Bamenda,Up-Station,138,3,24,15133000
+Bamenda,Commercial Ave,366,3,15,38581000
+Kribi,Grand Batanga,182,2,7,33412000
+Yaoundé,Melen,308,6,2,151117000
+Bamenda,Up-Station,125,5,15,21219000
+Buea,Bonduma,330,6,19,63178000
+Bafoussam,Kamkop,219,4,21,37925000
+Garoua,Figuil,291,2,7,26638000
+Kribi,Centre Ville,361,4,7,58203000
+Douala,Bonapriso,383,2,7,130343000
+Douala,Logpom,96,4,7,37071000
+Garoua,Plateau,336,3,23,39832000
+Maroua,Louggéré,302,3,25,23461000
+Ngaoundéré,Centre,108,2,21,11199000
+Ngaoundéré,Ngaoundal,299,6,23,24675000
+Yaoundé,Bastos,266,5,10,116272000
+Yaoundé,Nlongkak,158,3,17,56342000
+Ngaoundéré,Centre,202,4,7,27772000
+Yaoundé,Tsinga,341,2,1,146042000
+Bamenda,Commercial Ave,107,6,27,12053000
+Ngaoundéré,Ngaoundal,306,3,27,30191000
+Douala,Akwa,254,2,12,94828000
+Garoua,Bibémi,276,5,30,28780000
+Bamenda,Nkwen,139,3,9,17101000
+Douala,Bonanjo,220,2,1,102651000
+Bamenda,Up-Station,89,4,2,15538000
+Yaoundé,Melen,180,4,3,86579000
+Maroua,Domayo,356,4,1,33783000
+Ngaoundéré,Baladji,358,4,16,35894000
+Limbe,Mabeta,220,3,8,34033000
+Limbe,New Town,221,6,29,25257000
+Garoua,Figuil,348,2,2,38610000
+Bamenda,Mile 2,127,3,28,12851000
+Bafoussam,Djeleng,205,3,14,40044000
+Limbe,Down Beach,343,3,29,53928000
+Buea,Bonduma,119,2,23,23786000
+Limbe,Bota,369,3,22,51444000
+Limbe,New Town,188,6,1,25318000
+Ngaoundéré,Ngaoundal,82,2,10,10615000
+Limbe,Mabeta,286,4,22,41707000
+Douala,Bonapriso,98,5,28,31271000
+Douala,Logpom,358,4,4,152335000
+Douala,Bali,246,6,27,73727000
+Kribi,Centre Ville,187,5,3,27315000
+Bamenda,Nkwen,377,5,4,67217000
+Bafoussam,Kamkop,150,4,0,22671000
+Kribi,Grand Batanga,187,3,5,33364000
+Yaoundé,Elig-Essono,79,6,15,25173000
+Garoua,Bibémi,216,6,25,24650000
+Bafoussam,Centre,397,3,12,61404000
+Yaoundé,Obili,239,5,16,83540000
+Bamenda,Mile 2,74,2,28,11791000
+Buea,Clerks Quarter,195,2,3,44297000
+Kribi,Londji,220,4,19,39569000
